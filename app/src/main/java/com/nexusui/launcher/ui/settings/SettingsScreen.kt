@@ -109,7 +109,7 @@ internal val SETTINGS_INDEX: List<Triple<String, String, Section>> = listOf(
     Triple("Open the dashboard when the car starts", "start boot ignition", Section.CONTROLS),
     Triple("Resume music", "start spotify youtube", Section.CONTROLS),
     Triple("Car on the dashboard", "3d photos model", Section.CAR),
-    Triple("Car Models", "3d model download corolla vehicle catalog", Section.CAR),
+    Triple("Car Models", "3d model download corolla civic honda vehicle catalog", Section.CAR),
     Triple("Paint colour", "color white black", Section.CAR),
     Triple("Car views", "angle camera zoom rotate tilt reset", Section.CAR),
     Triple("Floor colour", "color ground stage background custom", Section.CAR),

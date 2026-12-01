@@ -1,0 +1,19 @@
+civic.glb in the repository's "cars" release (downloadable in Settings -> Car -> Car Models)
+
+Based on "Honda Civic 2022 (Free Download)" by Ricy
+https://sketchfab.com/3d-models/honda-civic-2022-free-download-d5ca29a5d2f341b691118ffb5560b19b
+Author: https://sketchfab.com/ricylegend
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Changes made for NexusUI:
+- Materials converted from specular-glossiness to metal-roughness; glass tinted, lamp covers, turn signals,
+  exhausts and brake discs recoloured; the all-zero vertex colours removed.
+- Scaled to 4.7 m long, centred with the wheels on the floor.
+- Simplified (the body paint and glass not), the body paint made recolourable with a clear coat.
+- Each wheel's rim parts joined into one part and its tyre kept separate so they can turn and steer; rims and
+  tyres recoloured.
+- Headlight and tail-light parts given their own materials so they can light up.
+- A reflection copy, studio floors, lane lines and a route-path material added.
+- A catalog photo (civic.webp) rendered from the result.

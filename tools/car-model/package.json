@@ -7,6 +7,7 @@
     "build": "node tesla.mjs",
     "build:avanza": "node process.mjs",
     "build:corolla": "node corolla.mjs",
+    "build:civic": "node civic.mjs",
     "catalog": "node catalog.mjs"
   },
   "engines": {

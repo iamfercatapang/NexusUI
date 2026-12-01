@@ -115,12 +115,20 @@ and material names (`paint`, `headlight`, `foglight`, `taillight`, `rim`, `tyre`
   `toyota_corolla.glb`. It keeps the model's own wheels: each rim (with its centre cap) and tyre is cut out as its own
   part, every part's placement is baked into its vertices so each wheel turns about its own axle, and the lamps are
   found by position.
+- `civic.mjs` builds `build/civic.glb` from "Honda Civic 2022 (Free Download)" by Ricy,
+  <https://sketchfab.com/3d-models/honda-civic-2022-free-download-d5ca29a5d2f341b691118ffb5560b19b>, CC BY 4.0
+  (`licenses/Civic-3D-model-CC-BY-4.0.txt`): download its **glTF binary (.glb)** into `input/` as
+  `honda_civic_2022.glb`. Its materials are specular-glossiness, so they are converted to metal-roughness first
+  (and its all-zero vertex colours dropped). It keeps the model's own wheels: each corner's rim parts (barrel,
+  spokes, bolts, centre badge) join into one `rim`, its tyre is the `tyre`; the lamps are found by part name. The car
+  has no fog lights, so it has no `foglight` (the app skips a missing lamp).
 - `thumbnail.py` renders a car's catalog photo (raised 3/4 front view, white paint, transparent background) with
   Blender, headless: `blender -b --python thumbnail.py -- build/corolla.glb build/corolla.webp`. The Avanza's is in
   the app (`app/src/main/assets/models/avanza.webp`).
 - `catalog.mjs` writes `build/cars.json` (name, file, photo, size, SHA-256, credits and the outline the app frames the
   car with). Add a new car to its `CARS` list.
 
-To add or update a car: build it, render its photo, run `node catalog.mjs`, then upload `cars.json`, the `.glb` and
+To add or update a car: build it, render its photo, download the release's current `cars.json` into `build/` (its
+`pictures`, made by the app's Car pictures wizard, are kept), run `node catalog.mjs`, then upload `cars.json`, the `.glb` and
 the `.webp` to the `cars` release (replacing the old files). A rebuilt car gets a new checksum, so the app offers it as
 an update. Credit the model in `catalog.mjs` (shown in the app), the README and `licenses/`.
